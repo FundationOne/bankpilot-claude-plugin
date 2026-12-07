@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bankpilot": {
+      "type": "http",
+      "url": "https://bankpilot.eu/mcp"
+    }
+  }
+}

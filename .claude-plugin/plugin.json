@@ -1,0 +1,21 @@
+{
+  "name": "bankpilot",
+  "displayName": "BankPilot",
+  "description": "Ask Claude whether the payments you expect have reached your bank account, such as rent or salary, using the rules you set in BankPilot.",
+  "version": "1.0.0",
+  "author": {
+    "name": "BankPilot",
+    "email": "info@bankpilot.eu",
+    "url": "https://www.bankpilot.eu"
+  },
+  "homepage": "https://www.bankpilot.eu/ki-assistent",
+  "privacyPolicyUrl": "https://www.bankpilot.eu/privacy",
+  "license": "MIT",
+  "keywords": [
+    "banking",
+    "payments",
+    "rent",
+    "personal finance",
+    "germany"
+  ]
+}
