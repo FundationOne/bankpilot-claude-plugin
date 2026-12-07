@@ -9,7 +9,11 @@
     "url": "https://www.bankpilot.eu"
   },
   "homepage": "https://www.bankpilot.eu/ki-assistent",
+  "repository": "https://github.com/FundationOne/bankpilot-claude-plugin",
+  "documentationUrl": "https://www.bankpilot.eu/anleitung",
+  "supportUrl": "https://www.bankpilot.eu/kontakt",
   "privacyPolicyUrl": "https://www.bankpilot.eu/privacy",
+  "termsOfServiceUrl": "https://www.bankpilot.eu/agb",
   "license": "MIT",
   "keywords": [
     "banking",
